@@ -1,0 +1,303 @@
+[
+{
+  "model": "issues.status",
+  "pk": 1,
+  "fields": {
+    "name": "новый"
+  }
+},
+{
+  "model": "issues.status",
+  "pk": 2,
+  "fields": {
+    "name": "в процессе"
+  }
+},
+{
+  "model": "issues.status",
+  "pk": 3,
+  "fields": {
+    "name": "сделано"
+  }
+},
+{
+  "model": "issues.status",
+  "pk": 4,
+  "fields": {
+    "name": "в процессе"
+  }
+},
+{
+  "model": "issues.type",
+  "pk": 1,
+  "fields": {
+    "name": "задача"
+  }
+},
+{
+  "model": "issues.type",
+  "pk": 2,
+  "fields": {
+    "name": "ошибка"
+  }
+},
+{
+  "model": "issues.type",
+  "pk": 3,
+  "fields": {
+    "name": "улучшение"
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 11,
+  "fields": {
+    "created_at": "2026-06-11T12:13:05.301Z",
+    "updated_at": "2026-06-11T12:14:18.287Z",
+    "summary": "2",
+    "description": "2",
+    "status": 1,
+    "types": [
+      3
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 12,
+  "fields": {
+    "created_at": "2026-06-12T12:06:36.774Z",
+    "updated_at": "2026-06-12T12:06:36.774Z",
+    "summary": "6",
+    "description": "6",
+    "status": 1,
+    "types": [
+      1
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 14,
+  "fields": {
+    "created_at": "2026-06-13T16:33:00.678Z",
+    "updated_at": "2026-06-13T16:33:00.678Z",
+    "summary": "асан арстанович",
+    "description": "усенов программист с опытом 3-4 года",
+    "status": 1,
+    "types": [
+      2
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 15,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.295Z",
+    "updated_at": "2026-06-13T16:42:41.295Z",
+    "summary": "Ошибка входа в систему",
+    "description": "Пользователь не может войти в аккаунт",
+    "status": 1,
+    "types": [
+      2
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 16,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.304Z",
+    "updated_at": "2026-06-13T16:42:41.304Z",
+    "summary": "Добавить поиск",
+    "description": "Нужна строка поиска на главной",
+    "status": 2,
+    "types": [
+      1
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 17,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.305Z",
+    "updated_at": "2026-06-13T16:42:41.305Z",
+    "summary": "Исправить кнопку",
+    "description": "Кнопка не работает на мобильном",
+    "status": 1,
+    "types": [
+      2
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 18,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.307Z",
+    "updated_at": "2026-06-13T16:42:41.307Z",
+    "summary": "Обновить документацию",
+    "description": "Добавить описание всех методов",
+    "status": 3,
+    "types": [
+      1
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 19,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.308Z",
+    "updated_at": "2026-06-13T16:42:41.308Z",
+    "summary": "Оптимизировать запросы",
+    "description": "Запросы к базе работают медленно",
+    "status": 2,
+    "types": [
+      3
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 20,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.310Z",
+    "updated_at": "2026-06-13T16:42:41.310Z",
+    "summary": "Баг с формой",
+    "description": "Форма не сохраняет данные",
+    "status": 1,
+    "types": [
+      2
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 21,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.311Z",
+    "updated_at": "2026-06-13T16:42:41.311Z",
+    "summary": "Новый дашборд",
+    "description": "Создать страницу статистики",
+    "status": 2,
+    "types": [
+      1
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 22,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.312Z",
+    "updated_at": "2026-06-13T16:42:41.312Z",
+    "summary": "Исправить верстку",
+    "description": "Съезжает шапка сайта",
+    "status": 3,
+    "types": [
+      2
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 23,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.312Z",
+    "updated_at": "2026-06-13T16:42:41.312Z",
+    "summary": "Добавить фильтры",
+    "description": "Фильтрация по статусу задач",
+    "status": 2,
+    "types": [
+      3
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 24,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.313Z",
+    "updated_at": "2026-06-13T16:42:41.313Z",
+    "summary": "Ошибка регистрации",
+    "description": "Письмо не отправляется на почту",
+    "status": 1,
+    "types": [
+      2
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 25,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.314Z",
+    "updated_at": "2026-06-13T16:42:41.314Z",
+    "summary": "Обновить зависимости",
+    "description": "Обновить Django до новой версии",
+    "status": 3,
+    "types": [
+      3
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 26,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.314Z",
+    "updated_at": "2026-06-13T16:42:41.314Z",
+    "summary": "Добавить тесты",
+    "description": "Написать тесты для всех views",
+    "status": 2,
+    "types": [
+      1
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 27,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.315Z",
+    "updated_at": "2026-06-13T16:42:41.315Z",
+    "summary": "Баг с датами",
+    "description": "Неправильный формат даты в форме",
+    "status": 1,
+    "types": [
+      2
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 28,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.315Z",
+    "updated_at": "2026-06-13T16:42:41.315Z",
+    "summary": "Новый отчёт",
+    "description": "Отчёт по задачам за последний месяц",
+    "status": 3,
+    "types": [
+      1
+    ]
+  }
+},
+{
+  "model": "issues.issue",
+  "pk": 29,
+  "fields": {
+    "created_at": "2026-06-13T16:42:41.316Z",
+    "updated_at": "2026-06-13T16:42:41.316Z",
+    "summary": "Исправить стили",
+    "description": "Тёмная тема отображается неверно",
+    "status": 3,
+    "types": [
+      3
+    ]
+  }
+}
+]
