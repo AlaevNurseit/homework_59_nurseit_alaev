@@ -1,8 +1,8 @@
 from django.db import models
-from .base_model import BaseModel
-from .type import Type
-from .status import Status
-from .validators import NoUpperCaseValidator,MinWordsValidators
+from issues.models.issue_tracker.base_model import BaseModel
+from issues.models.issue_tracker.type import Type
+from issues.models.issue_tracker.status import Status
+from issues.models.validators import NoUpperCaseValidator,MinWordsValidators
 
 class Issue(BaseModel):
     summary = models.CharField(
