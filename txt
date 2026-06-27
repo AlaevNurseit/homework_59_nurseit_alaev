@@ -1,7 +1,0 @@
-from django.utils import timezone
-from datetime import timedelta
-from django.db.models import Q
-
-now = timezone.now()month_ago = now - timedelta(days=30)Issue.objects.filter(status__name='сделано',updated_at__gte=month_ago)
-now = timezone.now()month_ago = now - timedelta(days=30)Issue.objects.filter(status__name__in=['новый', 'в процессе'],types__name__in=['задача', 'ошибка']).distinct()
-now = timezone.now()month_ago = now - timedelta(days=30)Issue.objects.filter(~Q(status__name='сделано'),Q(summary__icontains='bug') | Q(types__name='ошибка')).distinct()

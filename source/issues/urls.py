@@ -1,6 +1,8 @@
+from django.contrib.auth.views import LoginView
 from django.urls import path
 from issues.views.issues_tracker import IssueCreateView, IssueDeleteView, IssueUpdateView, IssueDetailView,IssueListView
 from issues.views.project_views import ProjectView, ProjectDetailView, ProjectCreateView, ProjectUpdateView, ProjectDeleteView
+
 
 urlpatterns = [
     path("", IssueListView.as_view(), name="issue_list"),

@@ -1,0 +1,2 @@
+from .issues_tracker import IssueListView, IssueDetailView, IssueCreateView, IssueUpdateView, IssueDeleteView
+from .project_views import ProjectView, ProjectCreateView, ProjectDetailView, ProjectUpdateView, ProjectDeleteView
